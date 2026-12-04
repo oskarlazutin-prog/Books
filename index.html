@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Books — світ книг</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; color: #263238; background: #f5f3ef; line-height: 1.6; }
+    header { background: #243b35; color: white; padding: 22px 8%; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+    .logo { font-size: 27px; font-weight: 700; letter-spacing: 1px; }
+    nav a { color: white; text-decoration: none; margin-left: 20px; }
+    nav a:hover { text-decoration: underline; }
+    .hero { padding: 78px 8%; background: linear-gradient(120deg, #dce8df, #f0e6d6); }
+    .hero h1 { max-width: 650px; font-size: clamp(34px, 5vw, 58px); line-height: 1.1; margin: 0 0 18px; color: #243b35; }
+    .hero p { max-width: 620px; font-size: 18px; }
+    .button { display: inline-block; margin-top: 14px; background: #b46b45; color: white; padding: 12px 22px; border-radius: 7px; text-decoration: none; }
+    main { padding: 48px 8%; }
+    h2 { color: #243b35; font-size: 30px; margin-top: 0; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 22px; }
+    .card { background: white; border-radius: 12px; padding: 22px; box-shadow: 0 5px 18px #243b3512; }
+    .book-icon { font-size: 38px; }
+    .card h3 { margin: 10px 0 6px; color: #a45e3c; }
+    .about { background: #e7ece7; border-radius: 12px; padding: 28px; }
+    footer { text-align: center; background: #243b35; color: white; padding: 20px; }
+    @media (max-width: 560px) { header { padding: 18px 6%; } nav a { margin: 0 12px 0 0; } .hero, main { padding-left: 6%; padding-right: 6%; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">📚 BOOKS</div>
+    <nav>
+      <a href="#home">Головна</a>
+      <a href="#books">Книги</a>
+      <a href="#about">Про сайт</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h1>Відкривай нові світи разом із книгами</h1>
+    <p>Книги допомагають мріяти, дізнаватися нове та подорожувати уявою. Обирай історію, яка захопить саме тебе!</p>
+    <a class="button" href="#books">Переглянути добірку</a>
+  </section>
+
+  <main>
+    <section id="books">
+      <h2>Популярні жанри</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="book-icon">🧙</div>
+          <h3>Фентезі</h3>
+          <p>Чарівні світи, пригоди, незвичайні істоти та захопливі події.</p>
+        </article>
+        <article class="card">
+          <div class="book-icon">🕵️</div>
+          <h3>Детективи</h3>
+          <p>Таємниці, загадки й розслідування, у яких цікаво шукати відповіді.</p>
+        </article>
+        <article class="card">
+          <div class="book-icon">🚀</div>
+          <h3>Фантастика</h3>
+          <p>Майбутнє, космос, технології та сміливі наукові ідеї.</p>
+        </article>
+        <article class="card">
+          <div class="book-icon">🌿</div>
+          <h3>Пригоди</h3>
+          <p>Подорожі, випробування та герої, які не бояться діяти.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" style="margin-top: 48px;">
+      <div class="about">
+        <h2>Чому варто читати?</h2>
+        <p>Читання розвиває уяву, збагачує словниковий запас і допомагає краще розуміти світ. Навіть кілька сторінок на день можуть відкрити щось нове.</p>
+        <p><strong>Books</strong> — навчальний сайт-проєкт, створений для практичної роботи з розміщення сайту на GitHub Pages.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 BOOKS | Навчальний сайт-проєкт</footer>
+</body>
+</html>
